@@ -1,17 +1,17 @@
 # GitHub 每周关注度报告
 
 统计按 UTC 日界线；结束日期不含当天。
-本期：2026-12-03 至 2026-12-09；上期：2026-11-26 至 2026-12-02。
+本期：2026-12-04 至 2026-12-10；上期：2026-11-27 至 2026-12-03。
 
 | 指标 | 上期 | 本期 | 环比 |
 |---|---:|---:|---:|
-| 访问量 | 19 | 数据不足（6/7 天） | 数据不足 |
-| 访问每日独立数之和（非周去重） | 13 | 数据不足（6/7 天） | 数据不足 |
-| 完整克隆量 | 155 | 数据不足（6/7 天） | 数据不足 |
-| 完整克隆每日独立数之和（非周去重） | 110 | 数据不足（6/7 天） | 数据不足 |
-| Star 净增长 | 等待基线 | 等待基线 | — |
-| Fork 净增长 | 等待基线 | 等待基线 | — |
-| 订阅者 净增长 | 等待基线 | 等待基线 | — |
+| 访问量 | 12 | 数据不足（6/7 天） | 数据不足 |
+| 访问每日独立数之和（非周去重） | 11 | 数据不足（6/7 天） | 数据不足 |
+| 完整克隆量 | 148 | 数据不足（6/7 天） | 数据不足 |
+| 完整克隆每日独立数之和（非周去重） | 106 | 数据不足（6/7 天） | 数据不足 |
+| Star 净增长 | 0 | 0 | — |
+| Fork 净增长 | 1 | 0 | — |
+| 订阅者 净增长 | 0 | 0 | — |
 
 Star/Fork/订阅净增长按边界日期采集时刻的快照差计算，并非精确午夜值。
 克隆可能来自自动化，不代表安装或活跃用户。缺失日期不作为零处理。
@@ -19,7 +19,7 @@ GitHub 数据可能延迟，后续采集会修订流量日数据。
 
 ## 最近一次采集
 
-2026-12-10T15:21:18.725935+00:00
+2026-12-11T16:21:06.130106+00:00
 
 累计：21 Stars · 3 Forks · 1 订阅者。
 
@@ -33,12 +33,10 @@ GitHub 数据可能延迟，后续采集会修订流量日数据。
 
 ### 热门页面
 
-- /jiaqianjing/ComfyUI-Prism：23 次，17 独立访客
+- /jiaqianjing/ComfyUI-Prism：23 次，16 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/main/example/example_batch_upscale.png：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/main/requirements.txt：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/issues：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/issues/3：1 次，1 独立访客
-- /jiaqianjing/ComfyUI-Prism/issues/7：1 次，1 独立访客
-- /jiaqianjing/ComfyUI-Prism/issues/new：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/tree/main：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/tree/main/example：1 次，1 独立访客
