@@ -1,14 +1,14 @@
 # GitHub 每周关注度报告
 
 统计按 UTC 日界线；结束日期不含当天。
-本期：2026-12-22 至 2026-12-28；上期：2026-12-15 至 2026-12-21。
+本期：2026-12-23 至 2026-12-29；上期：2026-12-16 至 2026-12-22。
 
 | 指标 | 上期 | 本期 | 环比 |
 |---|---:|---:|---:|
-| 访问量 | 4 | 20 | +400.0% |
-| 访问每日独立数之和（非周去重） | 3 | 12 | +300.0% |
-| 完整克隆量 | 109 | 83 | -23.9% |
-| 完整克隆每日独立数之和（非周去重） | 72 | 67 | -6.9% |
+| 访问量 | 6 | 22 | +266.7% |
+| 访问每日独立数之和（非周去重） | 5 | 12 | +140.0% |
+| 完整克隆量 | 99 | 90 | -9.1% |
+| 完整克隆每日独立数之和（非周去重） | 64 | 74 | +15.6% |
 | Star 净增长 | 0 | 0 | — |
 | Fork 净增长 | 0 | 0 | — |
 | 订阅者 净增长 | 0 | 0 | — |
@@ -19,7 +19,7 @@ GitHub 数据可能延迟，后续采集会修订流量日数据。
 
 ## 最近一次采集
 
-2026-12-29T08:17:31.372962+00:00
+2026-12-30T07:52:17.663005+00:00
 
 累计：21 Stars · 3 Forks · 1 订阅者。
 
@@ -28,16 +28,17 @@ GitHub 数据可能延迟，后续采集会修订流量日数据。
 ### 来源网站
 
 - github.com：2 次，2 独立访客
+- Bing：2 次，1 独立访客
 
 ### 热门页面
 
-- /jiaqianjing/ComfyUI-Prism：11 次，11 独立访客
+- /jiaqianjing/ComfyUI-Prism：14 次，13 独立访客
 - /jiaqianjing/ComfyUI-Prism/commits/main：2 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/af359823d9c37e6b377823b92fc4c5bdbaca5fb0/__init__.py：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/af359823d9c37e6b377823b92fc4c5bdbaca5fb0/api_client.py：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/af359823d9c37e6b377823b92fc4c5bdbaca5fb0/midjourney_imagine_node.py：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/af359823d9c37e6b377823b92fc4c5bdbaca5fb0/requirements.txt：1 次，1 独立访客
+- /jiaqianjing/ComfyUI-Prism/blob/main/CLAUDE.md：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/main/README.md：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/blob/main/tests/test_github_metrics.py：1 次，1 独立访客
 - /jiaqianjing/ComfyUI-Prism/branches：1 次，1 独立访客
-- /jiaqianjing/ComfyUI-Prism/issues/1：1 次，1 独立访客
